@@ -86,7 +86,7 @@ public class AllFragment extends Fragment {
     }
 
     private void addimages(final ArrayList<AllMoviesModel> movies, final String imdbid,final String movielink, final RecyclerView.Adapter adapter) {
-        String url = "https://api.themoviedb.org/3/movie/" + imdbid + "?api_key=f70767cc10291d2bf829e069b0246b53";
+        String url = "https://api.themoviedb.org/3/movie/" + imdbid + "?api_key=" + BuildConfig.TMDB_API_KEY + "";
 
         JsonObjectRequest jsonObjectRequest = new JsonObjectRequest(Request.Method.GET, url, null, new Response.Listener<JSONObject>() {
             @Override

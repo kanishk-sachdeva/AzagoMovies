@@ -130,7 +130,7 @@ public class HotPicksFragment extends Fragment {
     }
 
     private void addimages(final ArrayList<HotPicksModel> movies, final String imdbid, final RecyclerView.Adapter adapter, final String movielink) {
-        String url = "https://api.themoviedb.org/3/movie/" + imdbid + "?api_key=f70767cc10291d2bf829e069b0246b53";
+        String url = "https://api.themoviedb.org/3/movie/" + imdbid + "?api_key=" + BuildConfig.TMDB_API_KEY + "";
 
         JsonObjectRequest jsonObjectRequest = new JsonObjectRequest(Request.Method.GET, url, null, new Response.Listener<JSONObject>() {
             @Override

@@ -98,7 +98,7 @@ public class AboutMovieActivity extends AppCompatActivity {
         toolbar = findViewById(R.id.toolbar);
         toolbar();
         imdbid = getIntent().getStringExtra("imdbid");
-        url = "https://api.themoviedb.org/3/movie/" + imdbid + "?api_key=f70767cc10291d2bf829e069b0246b53";
+        url = "https://api.themoviedb.org/3/movie/" + imdbid + "?api_key=" + BuildConfig.TMDB_API_KEY + "";
         image1 = findViewById(R.id.posterimagerelative);
         backicononclick.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -198,7 +198,7 @@ public class AboutMovieActivity extends AppCompatActivity {
         castrecycler.setAdapter(adapter);
 
 
-        String url = "https://api.themoviedb.org/3/movie/" + imdbid + "/credits?api_key=f70767cc10291d2bf829e069b0246b53";
+        String url = "https://api.themoviedb.org/3/movie/" + imdbid + "/credits?api_key=" + BuildConfig.TMDB_API_KEY + "";
         JsonObjectRequest jsonObjectRequest = new JsonObjectRequest(Request.Method.GET, url, null, new Response.Listener<JSONObject>() {
             @Override
             public void onResponse(JSONObject response) {
@@ -241,7 +241,7 @@ public class AboutMovieActivity extends AppCompatActivity {
 
 
     private void addimages(final String imdbid) {
-        String url = "https://api.themoviedb.org/3/movie/" + imdbid + "?api_key=f70767cc10291d2bf829e069b0246b53";
+        String url = "https://api.themoviedb.org/3/movie/" + imdbid + "?api_key=" + BuildConfig.TMDB_API_KEY + "";
 
         JsonObjectRequest jsonObjectRequest1 = new JsonObjectRequest(Request.Method.GET, url, null, new Response.Listener<JSONObject>() {
             @Override

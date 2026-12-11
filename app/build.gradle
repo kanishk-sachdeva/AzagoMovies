@@ -14,6 +14,9 @@ android {
         versionName "1.0"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        // TMDB key comes from the build environment: TMDB_API_KEY=xxx ./gradlew assembleDebug
+        buildConfigField "String", "TMDB_API_KEY", "\"${System.getenv('TMDB_API_KEY') ?: ''}\""
     }
 
     buildTypes {
